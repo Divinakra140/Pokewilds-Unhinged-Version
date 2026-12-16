@@ -5,7 +5,7 @@
 
 - Pokewilds with swordplay, gunplay, player health bar, story mode, Kanto-Johto Region, Gym Leaders, NPC's, Wanted levels, Vehicles, Romance and Recolored Sprites. Rated M for Mature.
 
-- This game will be released shortly, so if you found this, you are early, but feel free to enjoy the image of the Kanto-Johto Map that I made and is fully playable in game. Try clicking it and opening it in a seperate browser or downloading it from the releases page, you can zoom in and explore it in detail. 
+- This game will be released shortly, so if you found this, you are early, but feel free to enjoy the image of the Kanto-Johto Map that I made and is fully playable in game. Try clicking it and opening it in a seperate browser tab and zooming in to see the detail.
 
 - To prepare for the release, create a folder somewhere on your device with your own legally obtained Crystal, Red, Gold and Yellow game files, they should all end in .gbc aside from red which will be .gb and should all be Europe/USA or just USA. 
 
