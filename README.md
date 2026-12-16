@@ -1,20 +1,37 @@
 # Pokewilds-Unhinged
 <img width="12384" height="4800" alt="kanto_johto_exterior" src="https://github.com/user-attachments/assets/187363a0-99c9-488d-aa5b-40b90b7370ec" />
+# Description
 
-Pokewilds with swordplay, gunplay, player health bar, story mode, Kanto-Johto Region, Gym Leaders, NPC's, Wanted levels, Vehicles, Romance and Recolored Sprites. Rated M for Mature.
+- Pokewilds with swordplay, gunplay, player health bar, story mode, Kanto-Johto Region, Gym Leaders, NPC's, Wanted levels, Vehicles, Romance and Recolored Sprites. Rated M for Mature.
 
-This game will be released shortly, so if you found this, you are early, but feel free to enjoy the image of the Kanto-Johto Map that I made and is fully playable in game. Try clicking it and opening it in a seperate browser or downloading it from the releases page, you can zoom in and explore it in detail. 
+- This game will be released shortly, so if you found this, you are early, but feel free to enjoy the image of the Kanto-Johto Map that I made and is fully playable in game. Try clicking it and opening it in a seperate browser or downloading it from the releases page, you can zoom in and explore it in detail. 
 
-To prepare for the release, create a folder somewhere on your device with your own legally obtained Crystal, Red, Gold and Yellow game files, they should all end in .gbc aside from red which will be .gb and should all be Europe/USA or just USA. 
+- To prepare for the release, create a folder somewhere on your device with your own legally obtained Crystal, Red, Gold and Yellow game files, they should all end in .gbc aside from red which will be .gb and should all be Europe/USA or just USA. 
 
-The game will extract all of its needed assets from these four game files on the first launch since this game does not ship any of official art but rather some custom art, along with code-patching which uses code to recolor the sprites and tiles from the game files you provide during the first launch. 
+- The game will extract all of its needed assets from these four game files on the first launch since this game does not ship any of official art but rather some custom art, along with code-patching which uses code to recolor the sprites and tiles from the game files you provide during the first launch.
+
+# Credits
 
 Credits to SheerSt, as the original founder, developer and creator of Pokewilds as well as all of his contributors like Fourlastor, Seiinity, Fintastic and more who are working on the 0.9 release, Unhinged is not the 0.9 release, this is a very different direction but comes from the same foundation. [Original Pokewilds Repo](https://github.com/SheerSt/pokewilds)
 
-Credits to TryTheSauceBoss @ [Pokewilds Godot](https://github.com/TryTheSauceBoss/Pokewilds-Godot) and PuniPuni @ [LOGII Online](https://github.com/Divinakra140/Legacy-of-Goku-II-Online) who's games I have both been a development teammate on, and both game's contain code that is also in this game, and this. game is sort of a code-child of those two parents. There have been enhancements and massive modifications and reengineering that has been done to the code, so the game generates worlds much faster than it did in Sauce's Game due to Unhinged using a tile and collision system more similar to LOG2 Online. 
+Credits to TryTheSauceBoss @ [Pokewilds Godot](https://github.com/TryTheSauceBoss/Pokewilds-Godot) and PuniPuni @ [LOGII Online](https://github.com/Divinakra140/Legacy-of-Goku-II-Online) who's games I have both been a development teammate on, and both game's contain code that is also in this game, and this. game is sort of a code-child of those two parents along with my very own closed source Godot combat system and a ton of code unique to this game. I won't be opening unhinged source code, since my combat system is going to used in paid projects although the two code credits here are both open source and feel free to have at either of those. There have been enhancements and massive modifications and reengineering that has been done to the code, so the game generates worlds much faster than it did in Sauce's Game due to Unhinged using a tile and collision system more similar to LOG2 Online, thats the gist of it, without going into too much boring details.
 
 Credits to Megaman Omega and Shockslayer for allowing me to utilize the Crystal Clear overworld monster sprites, which were not fully colored but gave me a nice head start, and are a fresh take on the gen 2 artwork, which look different than pokewilds overworld sprites, which I then recolored and modified the anatomy of to better fit with my vision of how this game will look.
 
-This Game is for mature audiences only. I mean that. It is not a family friendly game. So do not play this with your children around, and do not allow children to play it, it is intended for 18+ even though on the surface it might look like a family friendly and very familiar game, it is not, and you will find out quickly in gameplay that the freedoms granted to the player allow for all kinds of crime and such. 
+# Target Audience Disclaimer and AI use Disclosure
 
-For more info on the detailed changes, gameplay mechanics, options and how it all works, please download the Intruction Manual and read through it. I am not going to write too much on this readme to keep the game feeling more like a mysterious GBC box that you happened to stumble upon in the retro game store, only to find out there was a game made between Red and Gold, that you somehow missed out on, and all you have to go on is the box front and back and the instruction manual inside. The next step is to pop it in your Gameboy and see what happens! Note* This is not a .gbc game and will not work in gbc emulators, it will only run on windows, Mac or Android. 
+- This Game is for mature audiences only. I mean that. It is not a family friendly game. So do not play this with your children around, and do not allow children to play it, it is intended for 18+ even though on the surface it might look like a family friendly and very familiar game, it is not, and you will find out quickly in gameplay that the freedoms granted to the player allow for all kinds of crime and such, which is optional, but nonetheless, violent and inappropriate for sensitive audiences.
+
+- This game was developed with the assistance of AI, as both code bases have AI-Assisted code and I used AI to help me integrate the code bases into one game and speed up the development process. Just know that no AI art will be found in this game; All of it is just extracted art straight from your game files, patched (modified and recolored) on first launch by the game's code along with some hand made sprite art that gets shipped as well. The only piece of AI art, is the Pokewilds logo on the back of the box art below, along with the "compatible with mac, pc and android badges". The rest of the box art is my own hand made art and I basically just got burned out drawing the logos turned out to be more tedious after the first few, and I just pulled up chatgpt and asked it to generate the logo and threw that on the back, so just thought I would be up front about that. The title screen in game is actually my own pixel art that I drew and then converted into a code patch so the game now extracts the title screen from your gold.gbc game file and rearranges the pixels on the screen to spell out "Pokewilds" and "unhinged version". This technique is used heavily throughout this project to produce new looks, and it is something I learned when developing LOG2II Online. It's a great little technique that allows developers to ship code that modifies preexisting assets on first launch, allowing for alternative looks and layouts of classic game assets without shipping the asset itself. 
+
+# Intention and Supported Platforms
+
+My intention here is to make the game feel more like a mysterious GBC box that you happened to stumble upon in the retro game store, only to find out there was a game made between Red and Gold, that you somehow missed out on, and all you have to go on is the box front and back and the instruction manual inside. That is why I am intentionally not writing too much on this Github readme, to keep the experience novel. Note* This is not a .gbc game and will not work in gbc emulators, it will only run on windows, Mac or Android. Keyboard and mouse works on desktop, as well as gamepad.
+
+<img width="1538" height="1369" alt="Game Box Cover Publishable" src="https://github.com/user-attachments/assets/4769e300-70d4-45fd-8a28-c97d96f294a9" />
+
+<img width="1724" height="1382" alt="Box Back Publishable" src="https://github.com/user-attachments/assets/7884dc58-325a-4696-9212-5d578cbfbfc6" />
+
+
+
+
