@@ -1,4 +1,4 @@
-# Pokewilds-Unhinged
+# Pokewilds Unhinged Version
 <img width="12384" height="4800" alt="kanto_johto_exterior" src="https://github.com/user-attachments/assets/187363a0-99c9-488d-aa5b-40b90b7370ec" />
 
 # Description
