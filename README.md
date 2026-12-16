@@ -29,7 +29,7 @@
 
 # Intention and Supported Platforms
 
-My intention here is to make the game feel more like a mysterious GBC box that you happened to stumble upon in the retro game store, only to find out there was a game made between Red and Gold, that you somehow missed out on, and all you have to go on is the box front and back and the instruction manual inside. That is why I am intentionally not writing too much on this Github readme, to keep the experience novel, because there is so much packed fun new stuff into this game that would take a book to describe. Note* This is not a .gbc game and will not work in gbc emulators, it will only run on windows, Mac or Android. Keyboard and mouse works on desktop, as well as gamepad.
+My intention here is to make the game feel more like a mysterious GBC box that you happened to stumble upon in the retro game store, only to find out there was a game made between Red and Gold, that you somehow missed out on, and all you have to go on is the box front and back and the instruction manual inside. That is why I am intentionally not writing too much on this Github readme, to keep the experience novel, because there is so much packed fun new stuff into this game that would take a small book to describe (which is what the instruction manual is). Note* This is not a .gbc game and will not work in gbc emulators, it will only run on windows, Mac or Android. Keyboard and mouse works on desktop, as well as gamepad.
 
 <img width="1538" height="1369" alt="Game Box Cover Publishable" src="https://github.com/user-attachments/assets/4769e300-70d4-45fd-8a28-c97d96f294a9" />
 
