@@ -1,5 +1,5 @@
 # Pokewilds Unhinged Version
-<img width="12384" height="4800" alt="kanto_johto_exterior" src="https://github.com/user-attachments/assets/187363a0-99c9-488d-aa5b-40b90b7370ec" />
+<img width="12416" height="5024" alt="Kanto-Johto-Map" src="https://github.com/user-attachments/assets/d3a48ace-3594-4cb4-aad5-62234d5f9aba" />
 
 # Description
 
