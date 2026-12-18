@@ -9,7 +9,8 @@
 
 - To prepare for the release, create a folder somewhere on your device with your own legally obtained Crystal, Red, Gold, Silver and Yellow game files, they should all end in .gbc aside from red which will be .gb and should all be Europe/USA or just USA. So to be clear, you need to provide 5 of your own game files in order to get this game to launch. This is a part of my committment to not ship assets, and to protect this project's longevity.
 
-- The game will extract all of its needed assets from these five game files on the first launch since this game does not ship any of official art but rather some custom art, along with code-patching which uses code to recolor the sprites and tiles from the game files you provide during the first launch.
+- The game will extract all of its needed assets from these five game files on the first launch since this game does not ship any of official art but rather some custom art, along with code-patching which uses code to recolor the sprites and tiles from the game files you provide during the first launch. You will be building a gen 1-2 only version of Pokewilds from legally owned art on your
+device the first time you launch the game and every time after that, the game will already have those assets extracted and ready to use, so the first launch takes longer. The .gbc and .gb game files are not needed after the first launch.
 
 # Credits
 
