@@ -7,6 +7,8 @@
 
 - A Gen 2 Godot Rebuild/Remix with Pokewilds randomized island generation and freeplay game modes, Pokewilds field moves and Pokewilds farming with a bunch of my own new gameplay dynamics and art such as hunting, swordplay, gunplay, player health bar, my own new story mode, seamless one-room kanto-johto region, gym leaders, NPC's, wanted levels, drivable vehicles, romance, recolored sprites, colosseum, gen 1 & 2 monsters only and a built-in map editor. Rated M for Mature. Read the instruction manual for a more complete game description and guide.
 
+<img width="1538" height="1369" alt="Game Box Cover Publishable" src="https://github.com/user-attachments/assets/4769e300-70d4-45fd-8a28-c97d96f294a9" />
+
 - This game will be released shortly, so if you found this, you are early, but feel free to enjoy the image of the Kanto-Johto Map that I made and is fully playable in game. Try clicking it and opening it in a seperate browser tab and zooming in to see the detail. This is a one-room godot map, with no loading screens or fade-to-black transitions between areas. I put it together using Unhinged's built-in map editor.
 
 - To prepare for the release, create a folder somewhere on your device with your own legally obtained Crystal, Red, Gold, Silver and Yellow game files, they should all end in .gbc aside from Red which will be .gb and should all be Europe/USA or just USA. So to be clear, you need to provide 5 of your own game files in order to get this game to launch. This is a part of my committment to not ship official assets, and to protect this project's longevity.
