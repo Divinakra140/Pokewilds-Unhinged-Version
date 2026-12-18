@@ -3,7 +3,7 @@
 
 # Description
 
-- This started out as a mod for Pokewilds called the Gen 2 Sprite Recoloration Project. One thing led to another and it ended up becoming a whole entire game. I chose Godot for familairity and flexibility when adding new gameplay dynamics. A proper description of what this project has essenitally become:
+- This started out as a mod for Pokewilds called the Gen 2 Sprite Recoloration Project. One thing led to another and it ended up becoming a whole entire game. I built an asset extractor for Gen 1 and 2 in C++ and it is built into the game so as to maintain legalities. I chose Godot as an engine for familairity and flexibility when adding new gameplay dynamics. I recently helped a friend with his Pokewild's Godot quite a bit and so a lot of it was already written in code and just needed to be reengineered a bit to perform better, then I went to town adding my own desired gameplay dynamics to a world I have loved for decades. A proper description of what this project has essenitally become:
 
 - A Gen 2 Godot Rebuild with Pokewilds randomized island generation and freeplay game mode and Pokewilds field moves, Pokewilds farming, hunting, swordplay, gunplay, player health bar, my own new story mode, seamless one-room kanto-johto region, gym leaders, NPC's, wanted levels, drivable vehicles, romance, recolored sprites, colosseum, gen 1 & 2 monsters only and a built-in map editor. Rated M for Mature. 
 
