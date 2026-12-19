@@ -41,4 +41,4 @@ My intention also is to make Pokewilds exactly as I wanted it to be. This game d
 
 Note* This is not a .gbc game and will not work in gbc emulators, it will only run on windows, Mac or Android. Keyboard and mouse works on desktop, as well as gamepad.
 
-I do not plan on supporting any other platforms or audiences. So please try to keep issues focused on bugs and describing them in detail, that will probably be the only thing I add to this, as I feel this is nearing completion and my passions satiated, its really just about polishing it now, but I am already most of the way there.  
+I do not plan on supporting any other platforms or audiences. So please try to keep issues focused on bugs and describing them in detail, that will probably be the only thing I add to this is bug fixes rather than more features.
