@@ -35,4 +35,10 @@ device the first time you launch the game and every time after that, the game wi
 
 # Intention and Supported Platforms
 
-My intention here is to make the game feel more like a mysterious GBC box that you happened to stumble upon in the retro game store, only to find out there was a story set between Red and Gold, that you somehow missed out on this game, and all you have to go on is the box front and back and the instruction manual inside. That is why I am intentionally not writing too much on this Github readme, to keep the experience novel, because there is so much packed fun new stuff into this game that would take a small book to describe (which is what the instruction manual is). Note* This is not a .gbc game and will not work in gbc emulators, it will only run on windows, Mac or Android. Keyboard and mouse works on desktop, as well as gamepad.
+My intention here is to make the game feel more like a mysterious GBC box that you happened to stumble upon in the retro game store, only to find out there was a story set between Red and Gold, that you somehow missed out on this game, and all you have to go on is the box front and back and the instruction manual inside. That is why I am intentionally not writing too much on this Github readme, to keep the experience novel, because there is so much fun new dynamics into this game that would take a small book to describe (which is what the instruction manual is). 
+
+My intention also is to make Pokewilds exactly as I wanted it to be. This game does not take into account any one else's visions or desires, and I do not plan on accommodating any requests for new added features or characters, think of this as a private stash of Pokewilds mods bundled into one playable package that I decided to make public. 
+
+Note* This is not a .gbc game and will not work in gbc emulators, it will only run on windows, Mac or Android. Keyboard and mouse works on desktop, as well as gamepad.
+
+I do not plan on supporting any other platforms or audiences. So please try to keep issues focused on bugs and describing them in detail, that will probably be the only thing I add to this, as I feel this is nearing completion and my passions satiated, its really just about polishing it now, but I am already most of the way there.  
